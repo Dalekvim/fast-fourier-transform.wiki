@@ -1,0 +1,7 @@
+The Fast Fourier Transform (FFT) is an efficient algorithm for the Discrete Fourier Transform, which converts a polynomial from its coefficient representation into a sample representation.
+
+Coefficients
+  The numbers before the powers of ``x`` in a polynomial.
+
+Sample
+  The value of the polynomial at different values of ``x``.
